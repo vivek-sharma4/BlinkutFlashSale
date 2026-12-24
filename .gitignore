@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.vscode/
+.env
+.env.*
+!.env.example
+*.user
+*.suo
+TestResults/
