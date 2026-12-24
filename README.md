@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Blinkut Flash Sale – Inventory API starter
 
 This is the first implementation slice, not the complete challenge submission.
@@ -26,3 +27,6 @@ POST `/api/cart/reserve`
 
 ## Still to implement
 JWT/token validation, exact evaluation token semantics, expiry worker, outbox publisher, RabbitMQ consumers, Checkout/Payment saga, Catalog read model, Redis waiting room/cache, rate limiting, notification worker, observability, k6 load test, deployment and integration tests.
+=======
+# BlinkutFlashSale
+>>>>>>> 7c5d3fbf891cfd38bfdd696577e9eea31df9d3a2
